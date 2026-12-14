@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="How it works: paste a lecture, pick a time and slide to lock, write what you learned">
+<defs><style>
+  .n{font:700 22px 'Inter Tight','Segoe UI',Helvetica,Arial,sans-serif;fill:#fff}
+  .h{font:700 23px 'Inter Tight','Segoe UI',Helvetica,Arial,sans-serif;fill:#F4F2EC}
+  .p{font:500 17px 'Inter Tight','Segoe UI',Helvetica,Arial,sans-serif;fill:#9A958C}
+  .card{fill:#141414;stroke:#2A2A2A;stroke-width:1.5}
+  .hi{fill:none;stroke:#FF6B2C;stroke-width:2.5;opacity:0;animation:hi 6s infinite}
+  .s1{animation-delay:0s}.s2{animation-delay:2s}.s3{animation-delay:4s}
+  @keyframes hi{0%{opacity:0}5%,28%{opacity:1}33%,100%{opacity:0}}
+  .flow{stroke:#FF6B2C;stroke-width:3;stroke-dasharray:6 8;animation:flow 1s linear infinite}
+  @keyframes flow{to{stroke-dashoffset:-14}}
+</style></defs>
+<g>
+  <rect class="card" x="70" y="30" width="340" height="200" rx="22"/>
+  <rect class="hi s1" x="70" y="30" width="340" height="200" rx="22"/>
+  <circle cx="116" cy="78" r="22" fill="#FF6B2C"/><text class="n" x="116" y="86" text-anchor="middle">1</text>
+  <text class="h" x="98" y="146">Paste a lecture</text>
+  <text class="p" x="98" y="180">Any YouTube video or playlist,</text>
+  <text class="p" x="98" y="204">or a course from the app.</text>
+</g><line class="flow" x1="418" y1="130" x2="452" y2="130"/>
+<g>
+  <rect class="card" x="460" y="30" width="340" height="200" rx="22"/>
+  <rect class="hi s2" x="460" y="30" width="340" height="200" rx="22"/>
+  <circle cx="506" cy="78" r="22" fill="#FF6B2C"/><text class="n" x="506" y="86" text-anchor="middle">2</text>
+  <text class="h" x="488" y="146">Pick a time, slide to lock</text>
+  <text class="p" x="488" y="180">Other apps, tabs and videos</text>
+  <text class="p" x="488" y="204">stay out until it ends.</text>
+</g><line class="flow" x1="808" y1="130" x2="842" y2="130"/>
+<g>
+  <rect class="card" x="850" y="30" width="340" height="200" rx="22"/>
+  <rect class="hi s3" x="850" y="30" width="340" height="200" rx="22"/>
+  <circle cx="896" cy="78" r="22" fill="#FF6B2C"/><text class="n" x="896" y="86" text-anchor="middle">3</text>
+  <text class="h" x="878" y="146">Write what you learned</text>
+  <text class="p" x="878" y="180">One line. Lock In quizzes you</text>
+  <text class="p" x="878" y="204">on it before you forget.</text>
+</g>
+</svg>

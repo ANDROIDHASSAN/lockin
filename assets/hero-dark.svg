@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Lock In: lock your screen to one lecture until the timer ends">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A0A0A"/><stop offset="1" stop-color="#1C130D"/></linearGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB27D"/><stop offset="1" stop-color="#FF6B2C"/></linearGradient>
+  <radialGradient id="glow"><stop offset="0" stop-color="#FF6B2C" stop-opacity=".35"/><stop offset="1" stop-color="#FF6B2C" stop-opacity="0"/></radialGradient>
+  <style>
+    .word{font:400 112px 'Instrument Serif',Georgia,'Times New Roman',serif;fill:#F4F2EC}
+    .in{font:italic 400 112px 'Instrument Serif',Georgia,'Times New Roman',serif;fill:#FF6B2C}
+    .tag{font:600 30px 'Inter Tight','Segoe UI',Helvetica,Arial,sans-serif;fill:#F4F2EC}
+    .sub{font:500 20px 'Inter Tight','Segoe UI',Helvetica,Arial,sans-serif;fill:#9A958C}
+    .chip{font:600 16px 'Inter Tight','Segoe UI',Helvetica,Arial,sans-serif;fill:#F4F2EC}
+    .fade{opacity:0;animation:up .9s ease-out forwards}
+    .d1{animation-delay:.15s}.d2{animation-delay:.45s}.d3{animation-delay:.75s}.d4{animation-delay:1.05s}
+    @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .arc{stroke-dasharray:691;stroke-dashoffset:691;animation:fill 6s ease-in-out infinite}
+    @keyframes fill{0%{stroke-dashoffset:691}70%,100%{stroke-dashoffset:0}}
+    .shackle{animation:shut 6s ease-in-out infinite}
+    @keyframes shut{0%,10%{transform:translateY(-16px)}22%,100%{transform:none}}
+    .pulse{transform-origin:960px 190px;animation:pulse 3s ease-in-out infinite}
+    @keyframes pulse{0%,100%{transform:scale(.92);opacity:.7}50%{transform:scale(1.06);opacity:1}}
+    .blink{animation:blink 6s steps(1) infinite}
+    @keyframes blink{0%,21%{opacity:0}22%,100%{opacity:1}}
+  </style>
+</defs>
+<rect width="1200" height="380" rx="28" fill="url(#bg)"/>
+<circle class="pulse" cx="960" cy="190" r="190" fill="url(#glow)"/>
+<g class="fade d1"><text x="70" y="160"><tspan class="word">lock </tspan><tspan class="in">in</tspan></text></g>
+<g class="fade d2"><text class="tag" x="74" y="222">Lock your screen to one lecture.</text></g>
+<g class="fade d3"><text class="sub" x="74" y="258">Until the timer ends, nothing else opens. Then write what you learned.</text></g>
+<g class="fade d4">
+  <g transform="translate(74,292)"><rect width="106" height="38" rx="19" fill="none" stroke="#2A2A2A" stroke-width="1.5"/><text class="chip" x="53" y="25" text-anchor="middle">Android</text></g><g transform="translate(192,292)"><rect width="106" height="38" rx="19" fill="none" stroke="#2A2A2A" stroke-width="1.5"/><text class="chip" x="53" y="25" text-anchor="middle">macOS</text></g><g transform="translate(310,292)"><rect width="106" height="38" rx="19" fill="none" stroke="#2A2A2A" stroke-width="1.5"/><text class="chip" x="53" y="25" text-anchor="middle">Windows</text></g><g transform="translate(428,292)"><rect width="106" height="38" rx="19" fill="none" stroke="#2A2A2A" stroke-width="1.5"/><text class="chip" x="53" y="25" text-anchor="middle">Web</text></g>
+</g>
+<circle cx="960" cy="190" r="110" fill="none" stroke="#2A2A2A" stroke-width="14"/>
+<circle class="arc" cx="960" cy="190" r="110" fill="none" stroke="url(#ring)" stroke-width="14" stroke-linecap="round" transform="rotate(-90 960 190)"/>
+<g class="shackle"><path d="M932 186v-24a28 28 0 0 1 56 0v24" fill="none" stroke="#F4F2EC" stroke-width="11" stroke-linecap="round"/></g>
+<rect x="918" y="182" width="84" height="64" rx="14" fill="#FF6B2C"/>
+<circle cx="960" cy="208" r="8" fill="#0A0A0A"/><rect x="956" y="210" width="8" height="18" rx="4" fill="#0A0A0A"/>
+<text class="sub blink" x="960" y="340" text-anchor="middle" style="font-weight:700;letter-spacing:4px;fill:#FF6B2C">LOCKED IN</text>
+</svg>

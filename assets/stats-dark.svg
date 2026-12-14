@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Inside the app: 165 modules, 273 topics, 8,612 videos, 1,854 lessons">
+<defs><style>
+  .v{font:700 48px 'Inter Tight','Segoe UI',Helvetica,Arial,sans-serif;fill:#FF6B2C}
+  .l{font:600 18px 'Inter Tight','Segoe UI',Helvetica,Arial,sans-serif;fill:#9A958C;letter-spacing:2px}
+  .f{opacity:0;animation:up .8s ease-out forwards}
+  @keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+</style></defs>
+<rect x="1" y="1" width="1198" height="148" rx="24" fill="#141414" stroke="#2A2A2A" stroke-width="1.5"/>
+<g class="f" style="animation-delay:0.15s"><text class="v" x="150" y="78" text-anchor="middle">165</text><text class="l" x="150" y="112" text-anchor="middle">MODULES</text></g><g class="f" style="animation-delay:0.4s"><text class="v" x="450" y="78" text-anchor="middle">273</text><text class="l" x="450" y="112" text-anchor="middle">TOPICS</text></g><g class="f" style="animation-delay:0.65s"><text class="v" x="750" y="78" text-anchor="middle">8,612</text><text class="l" x="750" y="112" text-anchor="middle">VIDEOS</text></g><g class="f" style="animation-delay:0.9s"><text class="v" x="1050" y="78" text-anchor="middle">1,854</text><text class="l" x="1050" y="112" text-anchor="middle">LESSONS</text></g>
+<line x1="300" y1="36" x2="300" y2="114" stroke="#2A2A2A" stroke-width="1.5"/><line x1="600" y1="36" x2="600" y2="114" stroke="#2A2A2A" stroke-width="1.5"/><line x1="900" y1="36" x2="900" y2="114" stroke="#2A2A2A" stroke-width="1.5"/>
+</svg>
